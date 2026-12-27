@@ -383,7 +383,7 @@ h1 small{font-weight:600}
 @media (min-width:600px){.opt{font-size:calc(clamp(26px,3.7vh,40px)*var(--zs,1))}.sorter,.word{font-size:calc(clamp(26px,3.6vh,36px)*var(--zs,1))}.lt{font-size:calc(21px*var(--zs,1))}.tp{font-size:calc(18px*var(--zs,1))}.ub b{font-size:calc(21px*var(--zs,1))}.ub small{font-size:calc(16px*var(--zs,1))}.kopt{font-size:calc(21px*var(--zs,1))}}
 /* ホーム：ボタンはすべて正方形。ミッションが一番大きい（4×4マスのうち3×3） */
 .hmp{flex:1 1 0;min-height:0;container-type:size;display:flex;flex-direction:column;gap:8px}
-.hmg{--s:min(100cqw,60cqh);flex:none;align-self:center;width:var(--s);height:var(--s);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:calc(var(--s)*.022)}
+.hmg{--s:min(100cqw,58cqh);flex:none;align-self:center;width:var(--s);height:var(--s);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:calc(var(--s)*.022)}
 .hmg .btn{flex-direction:column;gap:calc(var(--s)*.008);min-width:0;min-height:0;max-height:none;padding:2px;font-size:calc(var(--s)*.04);line-height:1.15;white-space:nowrap;overflow:hidden}
 .hmg .btn span{font-size:calc(var(--s)*.085);line-height:1.1}
 .hmg .btn small{font-size:calc(var(--s)*.03)!important;font-weight:400;line-height:1.1}
@@ -396,26 +396,22 @@ h1 small{font-weight:600}
 .hmt .hd h1{font-size:clamp(18px,5cqw,28px);line-height:1.2;margin:0}
 .hmd{flex:1 1 0!important;min-height:0;display:flex;align-items:center;gap:12px}
 .hmd #dog{flex:none;width:auto;height:100%;max-height:38cqw;aspect-ratio:1}
-.hst{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:.2em;font-size:clamp(14px,4.6cqw,26px);color:var(--muted);line-height:1.15}
+.hst{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:.1em;font-size:clamp(14px,4.6cqw,24px);color:var(--muted);line-height:1.15}
 .hst div{display:flex;align-items:baseline;gap:.4em;white-space:nowrap}
-.hst b{margin-left:auto;font-size:2em;color:var(--ink);font-variant-numeric:tabular-nums}.hst i{font-style:normal;font-size:.9em}
-.hmt .bub{margin:0;min-height:0;padding:.35em .8em;flex-direction:row;align-items:center;gap:.6em;white-space:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;line-height:1.3}
-.hmt .bub::-webkit-scrollbar{display:none}
+.hst b{margin-left:auto;font-size:1.8em;color:var(--ink);font-variant-numeric:tabular-nums}.hst i{font-style:normal;font-size:.9em}
+.hmt .bub{display:flex;align-items:center;margin:0;min-height:0;padding:0 .8em;overflow:hidden;line-height:1.3}
 .hmt .bub::before{right:auto;left:calc(19cqw - 8px);top:-8px}
-.hmt .bub .tg{flex:none;font-size:.62em;margin:0;padding:.15em .7em}
-.hmt .bub .tx{flex:none}
-.hmt .bub.mq{overflow:hidden}.hmt .bub.mq .tx{animation:bubmq var(--mqt,8s) ease-in-out infinite alternate}
-@keyframes bubmq{0%,12%{transform:translateX(0)}88%,100%{transform:translateX(var(--ov,0px))}}
-@media (prefers-reduced-motion:reduce){.hmt .bub.mq{overflow-x:auto}.hmt .bub.mq .tx{animation:none}}
-.hmt .lvc{padding:clamp(6px,2cqw,14px) clamp(10px,3.4cqw,22px)}
-.hmt .l1 b{font-size:clamp(18px,6.4cqw,36px)}
-.hmt .l1 .ttl{font-size:clamp(14px,4.6cqw,26px)}
-.hmt .l1 .xpt,.hmt .l1 .stk{font-size:clamp(13px,4.2cqw,24px)}
-.hmt .xb{height:clamp(8px,2.8cqw,16px);margin:clamp(3px,1.2cqw,8px) 0}
-.hmt .l2{font-size:clamp(14px,4.6cqw,26px)}
-.hmt .wd{width:clamp(22px,7.4cqw,42px);height:clamp(22px,7.4cqw,42px);font-size:clamp(11px,3.6cqw,20px)}
+.hmt .bub .bi{display:block;min-width:0}
+.hmt .bub .tg{display:inline-block;vertical-align:.12em;font-size:.62em;line-height:1.3;margin:0 .7em 0 0;padding:.1em .7em}
+.hmt .lvc{padding:clamp(6px,1.6cqw,10px) clamp(10px,3.4cqw,22px)}
+.hmt .l1 b{font-size:clamp(18px,6.4cqw,30px)}
+.hmt .l1 .ttl{font-size:clamp(14px,4.6cqw,22px)}
+.hmt .l1 .xpt,.hmt .l1 .stk{font-size:clamp(13px,4.2cqw,22px)}
+.hmt .xb{height:clamp(8px,2.8cqw,14px);margin:clamp(3px,1cqw,6px) 0}
+.hmt .l2{font-size:clamp(14px,4.6cqw,22px)}
+.hmt .wd{width:clamp(22px,7.4cqw,36px);height:clamp(22px,7.4cqw,36px);font-size:clamp(11px,3.6cqw,18px)}
 .hmt .gl svg{width:1.5em;height:1.5em}.hmt .gl b{font-size:1.1em}
-@media (max-height:680px){.hmt .lvc{padding:4px 10px}.hmt .l1 b{font-size:18px}.hmt .l1 .ttl,.hmt .l2{font-size:14px}.hmt .l1 .xpt,.hmt .l1 .stk{font-size:13px}.hmt .xb{height:8px;margin:3px 0}.hmt .wd{width:22px;height:22px;font-size:11px}}
+@media (max-height:680px){.hmt .hd{display:none}.hst{font-size:13px}.hst b{font-size:1.5em}.hmt .lvc{padding:4px 10px}.hmt .l1 b{font-size:18px}.hmt .l1 .ttl,.hmt .l2{font-size:14px}.hmt .l1 .xpt,.hmt .l1 .stk{font-size:13px}.hmt .xb{height:8px;margin:3px 0}.hmt .wd{width:22px;height:22px;font-size:11px}}
 </style>
 
 <div class="wrap" id="app"></div>
@@ -601,10 +597,12 @@ function fit(el){
 }
 function applyFs(){ try { const v = (store && store.set && store.set.fs) || 1; window.FS = v; document.documentElement.style.setProperty("--zs", v); } catch(e){} }
 function fitBub(){
-  const b = document.getElementById("bub"); if (!b) return;
-  const x = b.querySelector(".tx"); b.classList.remove("mq"); b.scrollLeft = 0; fit(b);
-  const ov = b.scrollWidth - b.clientWidth;
-  if (x && ov > 1){ x.style.setProperty("--ov", -(ov + 4) + "px"); b.style.setProperty("--mqt", Math.max(5, Math.round(ov / 22)) + "s"); b.classList.add("mq"); }
+  const b = document.getElementById("bub"), x = b && b.querySelector(".bi"); if (!x) return;
+  const max = +(b.dataset.max || 20) * (window.FS || 1), min = +(b.dataset.min || 13);
+  const H = Math.round(max * 1.3 * 2);            // いちばん大きい文字で2行ぶんの高さ
+  b.style.height = (H + Math.round(max * .5)) + "px";
+  let s = max; b.style.fontSize = s + "px";
+  while (s > min && x.offsetHeight > H + 1){ s -= 1; b.style.fontSize = s + "px"; }
 }
 addEventListener("resize", () => setTimeout(fitBub, 80));
 function fitAll(){ document.querySelectorAll(".fit").forEach(fit); }
@@ -634,13 +632,13 @@ function dogCheer(){
 function dogMsg(){
   const k = dogN++ % 3, pick = a => a[Math.floor(Math.random() * a.length)];
   const tg = ["おうえん", "アドバイス", "豆柴ちしき"][k];
-  return `<span class="tg">${tg}</span><span class="tx">${esc(k === 0 ? dogCheer() : k === 1 ? pick(DOG_ADV) : pick(DOG_TRV))}</span>`;
+  return `<span class="bi"><span class="tg">${tg}</span><span class="tx">${esc(k === 0 ? dogCheer() : k === 1 ? pick(DOG_ADV) : pick(DOG_TRV))}</span></span>`;
 }
 function home(){
   nextbar(null); $("#ov").hidden = true; run = null; cur = null;
   const done = nDone(), wrong = nWrong(), r = store.run;
   const L = lvInfo(store.xp), st = streak(), tq = todayQ(), goal = store.goal;
-  let h = `<div class="hmp"><div class="hmt"><div class="hd"><h1>英検5級 ドリル <small>Ver3.12</small></h1></div><div class="hmd">${DOG}<div class="hst"><div>正解ずみ<b>${done}</b><i>/${ALL.length}</i></div><div>まちがい<b>${wrong}</b><i style="visibility:hidden">/${ALL.length}</i></div></div></div><div class="bub" id="bub" data-max="${innerWidth >= 600 ? 30 : 20}" data-min="${innerWidth >= 600 ? 20 : 15}">${dogMsg()}</div>
+  let h = `<div class="hmp"><div class="hmt"><div class="hd"><h1>英検5級 ドリル <small>Ver3.12</small></h1></div><div class="hmd">${DOG}<div class="hst"><div>正解ずみ<b>${done}</b><i>/${ALL.length}</i></div><div>まちがい<b>${wrong}</b><i style="visibility:hidden">/${ALL.length}</i></div></div></div><div class="bub" id="bub" data-max="${innerWidth >= 600 ? 26 : 20}" data-min="${innerWidth >= 600 ? 18 : 12}">${dogMsg()}</div>
   <button class="lvc" id="qRec" aria-label="きろくを見る"><div class="l1"><b>Lv.${L.lv}</b><span class="ttl">${esc(L.name)}</span><span class="xpt">${L.cur}/${L.need}XP</span><span class="stk">🔥${st}日</span></div><div class="xb"><i style="width:${Math.round(L.cur / L.need * 100)}%"></i></div><div class="l2">${weekDots()}<span class="gl" style="white-space:nowrap;margin-left:auto"><b>${Math.min(tq, goal)}</b>/${goal} ${flowerHTML(22)}</span></div></button>
   ${diagLine()}${storageOK ? "" : `<div style="font-size:14px;line-height:1.3;color:var(--ng);font-weight:700">⚠ この端末では自動セーブができません。LINEなどのアプリ内ブラウザやプライベートブラウズではなく、Safariで開いてください。</div>`}</div>`;
   const hasRun = r && r.ids && r.ids.length;
